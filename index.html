@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Kosovo - Zbulo destinacionet më të bukura turistike në Kosovë.">
+    <title>Explore Kosovo | Turizmi në Kosovë</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Explore<span> Kosovo.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Hap menynë">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Ballina</a></li>
+                <li><a href="#destinations">Destinacionet</a></li>
+                <li><a href="#culture">Kultura</a></li>
+                <li><a href="#gallery">Galeria</a></li>
+                <li><a href="#contact">Kontakti</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">MIRË SE VINI NË KOSOVË</p>
+            <h1>Zbulo bukuritë e <span>Kosovës</span></h1>
+            <p>
+                Një vend i vogël me bukuri të mëdha.
+                Eksploro natyrën, historinë dhe kulturën
+                e mrekullueshme të vendit tonë.
+            </p>
+            <a href="#destinations" class="btn">Eksploro tani ↓</a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=900"
+                 alt="Peizazh natyror">
+        </div>
+
+        <div class="about-text">
+            <p class="subtitle">NJIH KOSOVËN</p>
+            <h2>Një vend që ia vlen të vizitohet</h2>
+            <p>
+                Kosova është një vend i pasur me bukuri natyrore,
+                histori të lashtë dhe tradita të veçanta.
+                Nga malet e larta të Rugovës deri te qytetet
+                historike si Prizreni, çdo cep ofron një
+                përvojë të paharrueshme.
+            </p>
+            <p>
+                Zbulo mikpritjen, ushqimet tradicionale dhe
+                peizazhet që e bëjnë Kosovën një destinacion
+                të veçantë turistik.
+            </p>
+            <a href="#culture" class="btn">Mëso më shumë</a>
+        </div>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section class="destinations section" id="destinations">
+        <div class="section-heading">
+            <p class="subtitle">VENDE TË MREKULLUESHME</p>
+            <h2>Destinacionet turistike</h2>
+            <p>Zgjidh destinacionin tënd të ardhshëm në Kosovë.</p>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                   placeholder="Kërko një destinacion...">
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">Të gjitha</button>
+            <button class="filter-btn" data-category="nature">Natyra</button>
+            <button class="filter-btn" data-category="city">Qytetet</button>
+            <button class="filter-btn" data-category="adventure">Aventura</button>
+        </div>
+
+        <div class="destination-grid" id="destinationGrid">
+
+            <article class="destination-card" data-category="city">
+                <img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=800"
+                     alt="Prizreni">
+                <div class="card-content">
+                    <span class="location">Prizren</span>
+                    <h3>Qyteti Historik</h3>
+                    <p>
+                        Prizreni njihet për urën e gurit,
+                        kalanë dhe bukurinë e qytetit të vjetër.
+                    </p>
+                    <a href="https://sq.wikipedia.org/wiki/Prizreni"
+                       target="_blank">Mëso më shumë →</a>
+                </div>
+            </article>
+
+            <article class="destination-card" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800"
+                     alt="Bjeshkët">
+                <div class="card-content">
+                    <span class="location">Rugovë</span>
+                    <h3>Gryka e Rugovës</h3>
+                    <p>
+                        Një nga mrekullitë natyrore të Kosovës,
+                        ideale për ecje dhe eksplorim.
+                    </p>
+                    <a href="https://sq.wikipedia.org/wiki/Gryka_e_Rugov%C3%ABs"
+                       target="_blank">Mëso më shumë →</a>
+                </div>
+            </article>
+
+            <article class="destination-card" data-category="adventure">
+                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800"
+                     alt="Brezovica">
+                <div class="card-content">
+                    <span class="location">Brezovicë</span>
+                    <h3>Qendra e Skijimit</h3>
+                    <p>
+                        Destinacion i njohur për sportet dimërore
+                        dhe peizazhet malore.
+                    </p>
+                    <a href="https://sq.wikipedia.org/wiki/Brezovica"
+                       target="_blank">Mëso më shumë →</a>
+                </div>
+            </article>
+
+            <article class="destination-card" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=800"
+                     alt="Ujëvarë">
+                <div class="card-content">
+                    <span class="location">Malishevë</span>
+                    <h3>Ujëvarat e Mirushës</h3>
+                    <p>
+                        Një bukuri natyrore me ujëvara dhe liqene
+                        që krijojnë një pamje fantastike.
+                    </p>
+                    <a href="https://sq.wikipedia.org/wiki/Uj%C3%ABvarat_e_Mirush%C3%ABs"
+                       target="_blank">Mëso më shumë →</a>
+                </div>
+            </article>
+
+            <article class="destination-card" data-category="city">
+                <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800"
+                     alt="Prishtina">
+                <div class="card-content">
+                    <span class="location">Prishtinë</span>
+                    <h3>Kryeqyteti</h3>
+                    <p>
+                        Qytet modern me histori, kulturë,
+                        muze dhe jetë të gjallë.
+                    </p>
+                    <a href="https://sq.wikipedia.org/wiki/Prishtina"
+                       target="_blank">Mëso më shumë →</a>
+                </div>
+            </article>
+
+            <article class="destination-card" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800"
+                     alt="Park kombëtar">
+                <div class="card-content">
+                    <span class="location">Deçan</span>
+                    <h3>Bjeshkët e Nemuna</h3>
+                    <p>
+                        Male madhështore dhe natyrë e pasur
+                        për adhuruesit e aventurës.
+                    </p>
+                    <a href="https://sq.wikipedia.org/wiki/Bjeshk%C3%ABt_e_Nemuna"
+                       target="_blank">Mëso më shumë →</a>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="noResults" class="no-results">
+            Nuk u gjet asnjë destinacion.
+        </p>
+    </section>
+
+    <!-- CULTURE SECTION -->
+    <section class="culture section" id="culture">
+        <div class="section-heading">
+            <p class="subtitle">TRADITA DHE HISTORI</p>
+            <h2>Kultura e Kosovës</h2>
+            <p>Njih nga afër pasurinë tonë kulturore.</p>
+        </div>
+
+        <div class="culture-grid">
+            <div class="culture-card">
+                <div class="culture-icon">🏛️</div>
+                <h3>Trashëgimia</h3>
+                <p>
+                    Monumentet historike, kalatë dhe objektet
+                    e trashëgimisë kulturore tregojnë historinë
+                    e gjatë të Kosovës.
+                </p>
+            </div>
+
+            <div class="culture-card">
+                <div class="culture-icon">🍽️</div>
+                <h3>Ushqimet tradicionale</h3>
+                <p>
+                    Flija, pite, specat me mazë dhe shumë
+                    specialitete të tjera tradicionale.
+                </p>
+            </div>
+
+            <div class="culture-card">
+                <div class="culture-icon">🎶</div>
+                <h3>Muzika dhe vallet</h3>
+                <p>
+                    Muzika tradicionale dhe vallet popullore
+                    janë pjesë e rëndësishme e identitetit tonë.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery section" id="gallery">
+        <div class="section-heading">
+            <p class="subtitle">BUKURITË E VENDIT TONË</p>
+            <h2>Galeria fotografike</h2>
+        </div>
+
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800"
+                 alt="Natyrë">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800"
+                 alt="Pyje">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"
+                 alt="Peizazh">
+            <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800"
+                 alt="Malet">
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+        <div class="section-heading">
+            <p class="subtitle">NA KONTAKTONI</p>
+            <h2>Ke ndonjë pyetje?</h2>
+            <p>Na shkruaj dhe ndaj me ne mendimet e tua.</p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+            <input type="text" id="name"
+                   placeholder="Emri yt" required>
+
+            <input type="email" id="email"
+                   placeholder="Email adresa" required>
+
+            <textarea id="message"
+                      placeholder="Shkruaj mesazhin tënd..."
+                      rows="5" required></textarea>
+
+            <button type="submit" class="btn">Dërgo mesazhin</button>
+
+            <p id="formMessage"></p>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#home" class="logo">Explore<span> Kosovo.</span></a>
+        <p>© 2026 Explore Kosovo. Të gjitha të drejtat e rezervuara.</p>
+        <p>Projekt shkollor – Turizmi në Kosovë 🇽🇰</p>
+    </footer>
+
+    <button id="backToTop" title="Kthehu lart">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
